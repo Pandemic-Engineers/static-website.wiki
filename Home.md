@@ -1,6 +1,8 @@
 ## Firstly
 Thank you for coming to this site and showing your interest. We welcome your participation and input.
 
+This was inspired by the speech Bill Gates gave in 2018, and propelled by the COVID-19 pandemic.
+
 ## Objectives
 The objective of this open source organisation is to collaboratively create a global pandemic alert system. Where individuals, institutions, governments are able to obtain real time information on various data points. This will allow the world to react and predict future epidemics, pandemics better and sooner. 
 
