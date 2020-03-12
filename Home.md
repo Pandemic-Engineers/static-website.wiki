@@ -29,3 +29,7 @@ This is the visualisation of the system, where one could use a web based user in
 
 ## Infrastructure
 We will be connecting these repos to a cloud infrastructure for continuous integration.
+
+## Links
+
+[Bill Gates: The next outbreak? We’re not ready](https://www.youtube.com/watch?v=6Af6b_wyiwI)
