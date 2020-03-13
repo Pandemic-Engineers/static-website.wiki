@@ -22,7 +22,7 @@ The initial technology we've used are:
 
 ## Federation
 This is the core of the system. All features of the system will be exposed via RESTful APIs. This is where one could register for an account, authenticate and log an event all via APIs.
-
+[More on Federation](./System:-Federation)
 
 ## Client Web
 This is the visualisation of the system, where one could use a web based user interface to interact with the Federation system.
